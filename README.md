@@ -1,0 +1,1 @@
+This is a simple mostly vibe coded tool for seeing the next celebrations of a small group of people
